@@ -118,4 +118,4 @@ Each game runs in its own storage session kept in `SAVES\<game>`. The source is 
 - Comic Book Resources: https://www.cbr.com/neutral-browser-escape-games-worth-playing/
 - Room Escape Artist on Flash's end and Flashpoint: https://roomescapeartist.com/2021/03/03/playing-dead-flash-escape-games-flashpoint/
 
-All game content belongs to its developer. Please support Neutral by playing on the official site as well.
+Installer made with Claude.ai. All game content belongs to its developer. Please support Neutral by playing on the official site as well.
