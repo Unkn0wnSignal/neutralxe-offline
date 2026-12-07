@@ -1,17 +1,3 @@
-# neutralxe offline - an installer/builder for LEVEL and SIGN
-
-**This repository is an installer, not a copy of the games.** It is a small build tool that turns game files *you* have
-downloaded through your own web browser into a portable offline Windows program (`neutralxe.exe`) that plays the browser
-room-escape games **LEVEL** and **SIGN** by *Neutral* (neutralxe.net) without a browser and without internet.
-
-- It contains **no game files** - no code, art, audio or loaders of the games. You acquire them yourself from the
-  developer's site with your browser (step-by-step below) and the build script packs them into the program on your own PC.
-- Without those files the program has nothing to play; the menu greys out any game whose files are missing.
-- The result is for personal offline use and archiving. Unofficial and not affiliated with the developer.
-
-How it fits together: **(1)** download the game files with your browser -> **(2)** put them in `games\level` / `games\sign` ->
-**(3)** run `build-exe.bat` -> **(4)** you get a portable `neutralxe.exe` containing your own copy.
-
 ## About neutralxe and the games
 
 **Neutral** (neutralxe.net) is a Japanese indie developer who has been making browser room-escape games and mini-games
@@ -29,6 +15,20 @@ you can run without a browser is a simple form of archiving.
 |------|------|-------|
 | **SIGN** | Listed Jan 2018; Unity WebGL version dated Apr 2022 | Escape from a locked room; some 3D puzzles. The developer's page says this version was made to test WebGL as a replacement for Flash. Unity 2019.4. |
 | **LEVEL** | Dec 2024 (update of 2024-12-19) | Neutral's return after a few years away; the developer's page says it took about two years to make. Unity 2021.3. |
+
+# neutralxe offline - an installer/builder for LEVEL and SIGN
+
+**This repository is an installer, not a copy of the games.** It is a small build tool that turns game files *you* have
+downloaded through your own web browser into a portable offline Windows program (`neutralxe.exe`) that plays the browser
+room-escape games **LEVEL** and **SIGN** by *Neutral* (neutralxe.net) without a browser and without internet.
+
+- It contains **no game files** - no code, art, audio or loaders of the games. You acquire them yourself from the
+  developer's site with your browser (step-by-step below) and the build script packs them into the program on your own PC.
+- Without those files the program has nothing to play; the menu greys out any game whose files are missing.
+- The result is for personal offline use and archiving. Unofficial and not affiliated with the developer.
+
+How it fits together: **(1)** download the game files with your browser -> **(2)** put them in `games\level` / `games\sign` ->
+**(3)** run `build-exe.bat` -> **(4)** you get a portable `neutralxe.exe` containing your own copy.
 
 ## Features
 - One portable `neutralxe.exe` for both games, fully offline.
