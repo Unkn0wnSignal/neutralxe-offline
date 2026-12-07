@@ -1,0 +1,33 @@
+{
+  "name": "neutralxe-offline",
+  "version": "1.0.0",
+  "description": "Installer/builder that packs browser-downloaded game files of LEVEL and SIGN into a portable offline program (no game files included)",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build:win": "electron-builder --win portable"
+  },
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "electron-builder": "^25.0.0"
+  },
+  "build": {
+    "appId": "local.neutralxe",
+    "productName": "neutralxe",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "main.js",
+      "games/**/*",
+      "!**/PUT_*_HERE.txt"
+    ],
+    "win": {
+      "target": "portable",
+      "signAndEditExecutable": false
+    },
+    "portable": {
+      "artifactName": "neutralxe.exe"
+    }
+  }
+}

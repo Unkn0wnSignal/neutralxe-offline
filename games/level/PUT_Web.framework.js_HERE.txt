@@ -1,0 +1,4 @@
+Put the file  Web.framework.js  in this folder (next to this note), then you can delete the note.
+Download address: https://roomx0.net/e/level/Build2_8/Web.framework.js.gz
+saved name must be Web.framework.js (remove .gz if your browser added it; the content is plain JavaScript)
+Full instructions: see README.md ("Getting the game files").

@@ -1,0 +1,4 @@
+Put the file  Web.json  in this folder (next to this note), then you can delete the note.
+Download address: https://roomx0.net/e/sign/v4_1/Web.json
+small text file
+Full instructions: see README.md ("Getting the game files").

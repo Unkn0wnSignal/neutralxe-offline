@@ -1,0 +1,4 @@
+Put the file  Web.data  in this folder (next to this note), then you can delete the note.
+Download address: https://roomx0.net/e/level/Build2_8/Web.data.gz
+saved name must be Web.data (remove .gz); about 23 MB
+Full instructions: see README.md ("Getting the game files").

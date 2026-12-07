@@ -1,0 +1,4 @@
+Put the file  Web.wasm  in this folder (next to this note), then you can delete the note.
+Download address: https://roomx0.net/e/level/Build2_8/Web.wasm.gz
+saved name must be Web.wasm (remove .gz); about 17 MB
+Full instructions: see README.md ("Getting the game files").

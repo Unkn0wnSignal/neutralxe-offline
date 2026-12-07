@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8"><title>SIGN</title>
+<style>
+  html,body{margin:0;height:100%;background:#000;overflow:hidden}
+  #wrap{position:fixed;inset:0;display:flex;align-items:center;justify-content:center}
+  #gameContainer{width:800px;height:480px;background:#000}   /* same fixed size as the original page */
+  #msg{position:fixed;inset:0;color:#ccc;font:16px sans-serif;display:flex;align-items:center;justify-content:center;pointer-events:none}
+</style>
+<script src="UnityLoader.js"></script>   <!-- old (Unity 2019.4) loader, from the original site -->
+</head>
+<body>
+<div id="wrap"><div id="gameContainer"></div></div>
+<div id="msg">Loading… 0%</div>
+<script>
+  // Mirrors the original page: UnityLoader.instantiate("gameContainer", "Web.json", ...)
+  var msg = document.getElementById('msg');
+  var gameInstance = UnityLoader.instantiate("gameContainer", "Web.json", {
+    onProgress: function (inst, p) {
+      if (p >= 1) msg.style.display = 'none'; else msg.textContent = 'Loading… ' + Math.round(p * 100) + '%';
+    }
+  });
+  var c = document.getElementsByTagName('canvas')[0];
+  if (c) c.ondragstart = function () { return false; };   // same as the original page
+</script>
+</body>
+</html>
